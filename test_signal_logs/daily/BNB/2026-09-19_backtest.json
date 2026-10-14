@@ -1,0 +1,46 @@
+{
+  "symbol": "BNB",
+  "period": "2026-09-19",
+  "total_signals": 1,
+  "activated": 1,
+  "not_activated": 0,
+  "wins": 1,
+  "tp1_count": 1,
+  "tp2_count": 1,
+  "tp3_count": 1,
+  "losses": 0,
+  "breakeven": 0,
+  "win_rate": 100.0,
+  "net_r": 2.0,
+  "net_percent": 2.0,
+  "signals_under_64_wins": 0,
+  "signals_under_64_losses": 0,
+  "winning_time_windows": [
+    "03:05 تا 03:20"
+  ],
+  "losing_signals_info": [],
+  "trades_detail": [
+    {
+      "time": "2026-09-19 03:00:00",
+      "action": "SELL_LIMIT",
+      "entry": 600.0,
+      "sl": 605.0,
+      "tp1": 595.0,
+      "tp2": 590.0,
+      "tp3": 585.0,
+      "win_rate_predicted": 65.0,
+      "status": "WIN",
+      "tps_hit": [
+        1,
+        2,
+        3
+      ],
+      "one_r_hit": false,
+      "r_multiple": 2.0,
+      "exit_reason": "لمس تمامی تارگت‌ها (TP3)",
+      "activation_time": "03:05:00",
+      "exit_time": "03:20:00"
+    }
+  ],
+  "candle_count": 4
+}

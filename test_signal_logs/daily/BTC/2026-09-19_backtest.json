@@ -1,0 +1,63 @@
+{
+  "symbol": "BTC",
+  "period": "2026-09-19",
+  "total_signals": 2,
+  "activated": 1,
+  "not_activated": 1,
+  "wins": 1,
+  "tp1_count": 1,
+  "tp2_count": 1,
+  "tp3_count": 1,
+  "losses": 0,
+  "breakeven": 0,
+  "win_rate": 100.0,
+  "net_r": 2.0,
+  "net_percent": 2.0,
+  "signals_under_64_wins": 0,
+  "signals_under_64_losses": 0,
+  "winning_time_windows": [
+    "02:05 تا 02:20"
+  ],
+  "losing_signals_info": [],
+  "trades_detail": [
+    {
+      "time": "2026-09-19 02:00:00",
+      "action": "BUY_LIMIT",
+      "entry": 80000.0,
+      "sl": 79500.0,
+      "tp1": 80500.0,
+      "tp2": 81000.0,
+      "tp3": 81500.0,
+      "win_rate_predicted": 70.0,
+      "status": "WIN",
+      "tps_hit": [
+        1,
+        2,
+        3
+      ],
+      "one_r_hit": false,
+      "r_multiple": 2.0,
+      "exit_reason": "لمس تمامی تارگت‌ها (TP3)",
+      "activation_time": "02:05:00",
+      "exit_time": "02:20:00"
+    },
+    {
+      "time": "2026-09-19 04:00:00",
+      "action": "BUY_LIMIT",
+      "entry": 70000.0,
+      "sl": 69500.0,
+      "tp1": 71000.0,
+      "tp2": 72000.0,
+      "tp3": 73000.0,
+      "win_rate_predicted": 60.0,
+      "status": "NOT_ACTIVATED",
+      "tps_hit": [],
+      "one_r_hit": false,
+      "r_multiple": 0.0,
+      "exit_reason": "عدم وجود دیتا",
+      "activation_time": null,
+      "exit_time": null
+    }
+  ],
+  "candle_count": 4
+}
